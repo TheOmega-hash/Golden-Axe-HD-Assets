@@ -4,5 +4,11 @@
     "url": "https://github.com/TheOmega-hash/Golden-Axe-HD-Assets/releases/download/texturas-v1/GoldenAxe-HD-texturas-1.zip",
     "sha256": "d56057ce29bffeff8ebbb12d6b5f5fef3d942f89d03458316b571805c6f73878",
     "size": 150597251
+  },
+  "textures_pc": {
+    "version": "1",
+    "url": "https://github.com/TheOmega-hash/Golden-Axe-HD-Assets/releases/download/pc-6x-v1/GoldenAxe-HD-PC-6x-v1.zip",
+    "sha256": "ed4a6461b525ef663cf9fdf2547af36e922694ab6deac402802a0b1c38232fad",
+    "size": 227105536
   }
 }
