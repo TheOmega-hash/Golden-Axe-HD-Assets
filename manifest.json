@@ -1,9 +1,9 @@
 {
   "textures": {
-    "version": "1",
-    "url": "https://github.com/TheOmega-hash/Golden-Axe-HD-Assets/releases/download/texturas-v1/GoldenAxe-HD-texturas-1.zip",
-    "sha256": "d56057ce29bffeff8ebbb12d6b5f5fef3d942f89d03458316b571805c6f73878",
-    "size": 150597251
+    "version": "2",
+    "url": "https://github.com/TheOmega-hash/Golden-Axe-HD-Assets/releases/download/texturas-v2/GoldenAxe-HD-texturas-2.zip",
+    "sha256": "63ad6e65358c716953985fe31f412e32d15e4ac4e7b1f754c9010672bebfa7f5",
+    "size": 237896277
   },
   "textures_pc": {
     "version": "1",
